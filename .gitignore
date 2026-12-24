@@ -1,0 +1,5 @@
+# File lokal dan hasil unggahan
+.env
+*.log
+uploads/*
+!uploads/.htaccess
